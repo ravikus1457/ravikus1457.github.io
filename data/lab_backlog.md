@@ -1,6 +1,6 @@
 # Lab roadmap (auto-generated)
 
-From 22216 live job postings. In-demand skills not yet covered by a lab:
+From 22539 live job postings. In-demand skills not yet covered by a lab:
 
 - [ ] **Network Security** — seen in 128 postings
 - [ ] **Terraform** — seen in 78 postings
