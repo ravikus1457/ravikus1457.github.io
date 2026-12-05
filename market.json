@@ -1,5 +1,5 @@
 {
-  "sampled_jobs": 23444,
+  "sampled_jobs": 23829,
   "aws": [
     {
       "skill": "IAM",
@@ -75,7 +75,7 @@
     },
     {
       "skill": "Network Security",
-      "count": 40,
+      "count": 41,
       "pct": 3
     },
     {
