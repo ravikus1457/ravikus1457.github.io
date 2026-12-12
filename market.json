@@ -1,5 +1,5 @@
 {
-  "sampled_jobs": 23829,
+  "sampled_jobs": 24313,
   "aws": [
     {
       "skill": "IAM",
@@ -23,7 +23,7 @@
     },
     {
       "skill": "CloudOps / Monitoring",
-      "count": 271,
+      "count": 272,
       "pct": 22
     },
     {
@@ -75,8 +75,8 @@
     },
     {
       "skill": "Network Security",
-      "count": 41,
-      "pct": 3
+      "count": 44,
+      "pct": 4
     },
     {
       "skill": "NAT / Routing",
